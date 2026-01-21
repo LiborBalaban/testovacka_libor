@@ -1,0 +1,65 @@
+@use "variables" as *
+
+
+
+=mobile
+  @media (max-width: #{$bp-mobile})
+    @content
+
+
+=tablet
+  @media (max-width: #{$bp-tablet})
+    @content
+
+
+=pc
+  @media (max-width: #{$max-width-container + 100px})
+    @content
+
+=laptop
+  @media (max-width: #{$bp-laptop})
+    @content
+
+
+
+=flex-center
+  display: flex
+  justify-content: center
+  align-items: center
+
+=flex-row($gap: 0, $justify: center, $align: center)
+  display: flex
+  flex-direction: row
+  justify-content: $justify
+  align-items: $align
+  gap: $gap
+  flex-wrap: wrap
+
+
+=flex-col($gap: 0, $justify: flex-start, $align: flex-start)
+  display: flex
+  flex-direction: column
+  justify-content: $justify
+  align-items: $align
+  gap: $gap
+
+
+=card($padding: 25px, $bg: $color-white)
+  background: $bg
+  padding: $padding
+  height: 100%
+  +flex-col($gap: 0px, $justify: center, $align: center)
+
+    
+=container($align:center)
+ +flex-row($gap: 25px, $justify: space-between, $align: $align)
+ max-width: $max-width-container
+ width: 100%
+ max-width: $max-width-container
+ 
+
+
+=links
+ color: $color-links
+ font-size: $a-secondary-font-size
+ font-weight: 500

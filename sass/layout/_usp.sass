@@ -1,0 +1,49 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+
+.usp-section
+  +flex-center
+  padding: 50px 0px
+  background: $color-primary
+  width: 100%
+  border-bottom: 1px solid $color-border
+
+  &__container
+    +flex-row($gap: 25px, $justify: space-between, $align: center)
+    max-width: $max-width-container
+    width: 100%
+
+    +pc
+      padding: 0px 50px  
+
+    +laptop
+      gap: 50px
+
+    +tablet
+      padding: 0px 20px
+      justify-content: center
+
+    +mobile
+      gap: 25px
+
+  &__card
+    +card($padding: 0px, $bg: transparent)
+    text-align: center
+
+    +mobile
+     flex: 1 1 155px
+
+  &__number
+      +flex-row($gap: 5px, $justify: center, $align: center)
+  &__value
+     font-size: 38px
+     font-weight: 600
+     color: $color-text
+
+  &__icon
+    color: $color-text-icon
+    font-size: 38px
+    font-weight: 600
+  p
+    color: $color-small-text

@@ -1,0 +1,43 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+
+.certificates
+  +flex-center
+  padding: 50px 0px
+  background: $color-primary
+  width: 100%
+  border-bottom: 1px solid $color-border
+
+  &__container
+    +flex-row($gap: 25px, $justify: space-between, $align: center)
+    max-width: $max-width-container
+    width: 100%
+    max-width: $max-width-container
+
+    +pc
+      padding: 0px 50px  
+
+    +laptop
+      gap: 50px
+      justify-content: center
+
+    +tablet
+      padding: 0px 20px
+
+    +mobile
+      gap: 50px
+
+  &__container_images
+    +flex-row($gap: 40px, $justify: space-between, $align: center)
+
+
+    +tablet
+     justify-content: center
+
+    +mobile
+      gap: 25px
+      justify-content: center
+
+  &__logo
+    height: 80px

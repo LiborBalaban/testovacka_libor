@@ -1,0 +1,47 @@
+@use "../abstracts/variables" as *
+@use "../abstracts/mixins" as *
+
+.input
+  width: 100%
+  background-color: $color-input-bg
+  border: none
+  height: 50px
+  padding: 25px
+
+  &::placeholder
+    color: $color-small-text
+    font-weight: 500
+    font-family: $font-primary
+    font-size: 14px
+
+.footer__input-wrapper
+  position: relative
+  width: 100%
+  height: 100%  
+  flex: 1
+  
+  &::after
+    content: '*'
+    position: absolute
+    right: 20px   
+    top: 50%
+    transform: translateY(-50%) 
+    color: $color-button 
+    font-size: 20px
+    pointer-events: none  
+
+
+.textarea
+  width: 100%
+  background-color: $color-input-bg
+  border: none
+  height: 100%
+  padding: 25px
+  resize: none
+
+  &::placeholder
+    color: $color-small-text
+    font-weight: 400
+    font-family: $font-primary
+    font-size: 14px
+    font-style: regular

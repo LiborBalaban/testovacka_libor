@@ -1,0 +1,267 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.footer
+  +flex-col($gap: 100px, $justify: center, $align: center)
+  padding: 100px 0px
+  background-color: $color-primary
+  width: 100%
+
+  +mobile
+      padding: 50px 0px
+      gap: 50px
+
+
+  &__container
+    +container(start)
+    gap: 100px
+
+    +pc
+      padding: 0px 50px  
+
+    +laptop
+      gap: 50px
+
+    +tablet
+      padding: 0px 20px
+    
+    
+  &__left
+    +flex-row($gap: 75px, $justify: space-between, $align: start)
+
+    +laptop
+      gap: 50px
+
+    +mobile
+      width: 100%
+
+  &__col
+    +flex-col($gap: 50px, $justify: space-between, $align: flex-start)
+    height: 100%
+    flex: 1 1 250px
+
+    &--form
+     flex: 1 1 200px
+      
+    +laptop
+       gap: 50px !important
+    
+    +mobile
+      +flex-center
+
+  &__col--contacts
+    .footer__row
+        justify-content: start
+    
+    +mobile
+     .footer__row
+        justify-content: center
+
+     
+     
+  &__col--form
+    gap: 80px 
+    .footer__block
+      padding: 0px 0px 0px 100px
+      
+      p
+         font-weight: 500
+
+         &:last-child
+          font-weight: 400
+
+    +laptop
+     .footer__block
+        padding: 0
+
+    +mobile
+     .footer__row
+        flex-direction: column
+
+  &__block
+    +flex-col($gap: 25px, $justify: flex-start, $align: flex-start)
+    width: 100%
+    position: relative
+
+    +mobile
+      +flex-center
+      p
+       text-align: center
+
+    
+
+    h5
+     color: $color-text
+     font-size: $h5-font-size
+     font-weight: $h5-font-weight
+
+    ul>li
+     color: $color-text 
+     font-size: $text-font-size
+     font-weight: $text-font-weight
+
+    ul
+     +flex-col($gap: 10px, $justify: flex-start, $align: flex-start)
+     +mobile
+      +flex-center
+
+    ul> li> a
+      color: $color-links  
+      font-size: $a-secondary-font-size
+      font-weight: 500  
+
+    p
+     color: $color-text 
+     font-size: $text-font-size
+     font-weight: $text-font-weight
+
+    &--links
+      p
+       color: $color-links  
+       font-size: $a-secondary-font-size
+       font-weight: 500  
+
+    +mobile
+     h5
+      font-size: 16px 
+
+     p
+      font-size: 14px
+
+     ul>li
+      font-size: 14px
+  
+  &__link
+    +links
+    border-bottom: 1px solid $color-links
+    padding-bottom: 0px 
+
+
+  &__block_small
+    +flex-col($gap: 10px, $justify: flex-start, $align: flex-start)
+
+
+    h6
+     color: $color-text
+     font-size: $h6-font-size
+     font-weight: $h6-font-weight
+
+    p
+     color: $color-text 
+     font-size: $text-font-size
+     font-weight: $text-font-weight
+
+    +mobile
+      +flex-center
+
+      p
+       font-size: 14px
+
+
+  &__row
+    +flex-row($gap: 15px, $justify: space-between, $align: center)
+    width: 100% 
+   
+    
+    &:first-child
+      a
+        font-weight: 700
+        color: $color-text
+    a
+     color: $color-text
+     font-size: $text-font-size
+     font-weight: $text-font-weight
+    
+    +mobile
+      +flex-center
+      
+      a
+       font-size: 14px 
+
+  &__socials
+    +flex-row($gap: 25px, $justify: centter, $align: center)
+
+    a
+     +flex-center
+
+     img
+      height: 18px
+
+  &__form   
+    +flex-row($gap: 15px, $justify: center, $align: stretch)
+    width: 100%
+
+  &__form_col
+    +flex-col($gap: 15px, $justify: flex-start, $align: flex-start)
+    flex: 1 1 200px
+
+    &:last-child
+      .footer__input-wrapper::after
+        top: 12px           
+        transform: none
+
+  &__terms
+    font-size: 12px !important
+    font-weight: 500 !important
+    color: $color-links !important
+
+    a 
+     font-size: 12px
+     color: $color-links
+     font-weight: 500
+     border-bottom: 1px solid $color-links
+     padding-bottom: 0px 
+    
+  &__line
+    height: 1px
+    background-color: $color-border
+    width: 100%
+
+
+  &__bottom
+    border-top: 1px solid $color-border
+    padding: 50px 0
+    width: 100%
+    +flex-center
+
+  &__bottom__container
+    +container
+
+    +pc
+      padding: 0px 50px  
+
+    +laptop
+      gap: 50px
+
+    +tablet
+      padding: 0px 20px
+
+    +mobile
+      +flex-center
+      gap: 25px
+
+  &__bottom__block
+    +flex-row($gap: 0px, $justify: center, $align: center)
+    +mobile
+     gap: 25px
+
+    img
+     +mobile
+      display: none
+
+  &__bottom__info
+    +flex-col($gap: 8px, $justify: flex-start, $align: flex-start)
+      
+    h5
+     color: $color-text
+     font-size: $h6-font-size
+     font-weight: $h5-font-weight
+
+    ul
+     +flex-row($gap: 15px, $justify: center, $align: center)
+     li>a
+        color: $color-links
+        font-size: $a-secondary-font-size
+
+    +mobile
+      +flex-center    
